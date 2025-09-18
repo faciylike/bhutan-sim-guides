@@ -58,3 +58,10 @@ layout: default
 
 　　所以，放平心态。买一张本地卡，是为了在需要时能导航、报平安，而不是为了在静谧的寺庙里直播。适度的失联，或许才是你来不丹真正要寻找的东西之一。
 　　<<<END_
+
+<!-- crosslink -->
+---
+
+## 相关指南
+
+- [Bhutan eSIM/流量卡价格与覆盖](https://azpetavircava.github.io/bhutan-data-plans)
